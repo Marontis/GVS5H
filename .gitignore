@@ -1,5 +1,6 @@
 # Credentials. Never tracked; see the note at the top of README.md.
 .env*
+!.env.sample
 *.key
 .credentials*
 
@@ -28,16 +29,26 @@ venv/
 *.egg-info/
 .ipynb_checkpoints/
 
-# LaTeX build artifacts
+# LaTeX build artifacts. The built PDF is tracked.
 *.aux
 *.log
 *.out
 *.toc
+*.lof
+*.lot
 *.synctex.gz
 *.fls
 *.fdb_latexmk
 *.bbl
 *.blg
+*.bcf
+*.run.xml
+
+# Superseded drafts, archived by their modified date.
+paper/old/
+blog/
+paper/cover*
+paper/*.zip
 
 # OS
 .DS_Store
@@ -45,3 +56,4 @@ venv/
 # Agents
 CLAUDE.md
 AGENTS.md
+
